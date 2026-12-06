@@ -1,7 +1,7 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
-
+> Student Name: **Gurleen kour**
+> GitHub Username: **Gurleen-nait**
 ![Website Screenshot](./docs/images/screenshot.png)
 
 In this assignment, you will demonstrate your ability to
